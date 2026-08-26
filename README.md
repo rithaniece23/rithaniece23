@@ -125,14 +125,6 @@ Firmware Development
 
 ---
 
-📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rithaniece23&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rithaniece23&layout=compact&theme=tokyonight)
-
----
-
 🤝 Let's Connect
 
 📧 rithanimathi2020@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/rithani-linkedin)
